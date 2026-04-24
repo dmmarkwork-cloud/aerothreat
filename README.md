@@ -7,7 +7,7 @@ systems domain knowledge with security methodology from DO-326A.
 
 ---
 
-## Why this matters
+## Why am i doing this?
 
 General aviation aircraft operate systems that are fundamentally unauthenticated:
 
@@ -38,22 +38,22 @@ security analysis at the intersection of aeronautical and cybersecurity engineer
 
 | | |
 |-|-|
-| Total threats | 15 |
-| High / Critical | 9 |
-| Medium | 6 |
-| Systems analysed | 5 |
-| Countermeasures | 4 |
+| Total threats | - |
+| High / Critical | - |
+| Medium | - |
+| Systems analysed | - |
+| Countermeasures | - |
 | Standards referenced | DO-326A, DO-356A, ICAO Annex 17, EASA CS-CYB |
 
 ### Top threats by DREAD score
 
 | Rank | Threat | Score |
 |------|--------|-------|
-| 1 | ADS-B ICAO cloning | 7.8 |
-| 2 | Ghost aircraft injection | 7.4 |
-| 3 | ATC voice impersonation | 7.2 |
-| 4 | ADS-B tracking / disclosure | 7.0 |
-| 5 | GPS jamming | 6.8 |
+| 1 | ADS-B ICAO cloning | - |
+| 2 | Ghost aircraft injection | - |
+| 3 | ATC voice impersonation | - |
+| 4 | ADS-B tracking / disclosure | - |
+| 5 | GPS jamming | - |
 
 ---
 
