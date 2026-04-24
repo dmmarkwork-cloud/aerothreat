@@ -99,4 +99,3 @@ on most certified general aviation equipment.
 ## Author
 
 Mark Lorenz Yamanaka — Aeronautical Engineer | Cybersecurity (Security+ candidate)
-GitHub: [handle] | LinkedIn: [[profile](https://www.linkedin.com/in/mark-lorenz-yamanaka-6161a3210/)]
